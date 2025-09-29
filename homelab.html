@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Homelab Enterprise Virtualization | Adam Posey</title>
+  <meta name="description" content="Homelab that simulates an enterprise environment: virtualization, networking, Docker, and web hosting." />
+  <link rel="stylesheet" href="styles.css">
+ 
+</head>
+<body>
+  <header role="banner">
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="compliance.html">Compliance Project</a></li>
+        <li><a aria-current="page" href="homelab.html">Homelab Project</a></li>
+        <li><a href="mailto:ad501452@ucf.edu">Contact</a></li>
+      </ul>
+    </nav>
+    <h1 class="page-title">Homelab Enterprise Virtualization</h1>
+    <p class="lede">Personal project · Server build, virtualization, networking, Docker, and website hosting with external access.</p>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <div class="grid">
+      <section class="card">
+        <h2>Overview</h2>
+        <p>
+          Built a homelab to emulate enterprise infrastructure for learning and experimentation. The lab hosts multiple VMs,
+          services, and a public-facing website, enabling end-to-end practice of system administration, networking, security,
+          and platform operations.
+        </p>
+        <div class="env">
+          <div><strong>Hardware:</strong> Ryzen 7 3700X workstation; i9-14900K/RTX 4060 Ti 64GB rig; multi-drive storage</div>
+          <div><strong>Virtualization:</strong> Hyper-V, VirtualBox/VMware</div>
+          <div><strong>OS:</strong> Ubuntu Server 24.04 LTS, Windows Server/Windows 11</div>
+          <div><strong>Networking:</strong> NAT & bridged, VLAN exploration, static IPs, port forwarding</div>
+        </div>
+
+        <figure>
+          <img src="homelab.jpeg" alt="Photo of my homelab computer build" />
+          <figcaption>My homelab server build powering the virtualization and networking environment.</figcaption>
+        </figure>
+      </section>
+
+      <aside>
+        <figure>
+          <img src="homelab.png" alt="Block diagram of homelab servers, VMs, router, and external access" />
+          <figcaption>Topology sketch of host → hypervisor → VMs and router exposing a website securely to the Internet.</figcaption>
+        </figure>
+      </aside>
+    </div>
+
+    <section class="card">
+      <h2>Key Features</h2>
+      <ul>
+        <li>VM sprawl study and consolidation with snapshots and backups.</li>
+        <li>Ubuntu Server hosting with Docker for apps/services; experiments with local AI models.</li>
+        <li>Reverse proxy and port-forwarding to expose a website externally with basic hardening.</li>
+        <li>Monitoring and logs for availability checks and troubleshooting.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>Skills Learned</h2>
+      <p>
+        <span class="badge">Virtualization</span>
+        <span class="badge">Linux Server Admin</span>
+        <span class="badge">Networking & VLANs</span>
+        <span class="badge">Docker & Containers</span>
+        <span class="badge">Web Hosting</span>
+        <span class="badge">Backup & Snapshots</span>
+        <span class="badge">Security Basics</span>
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>Outcomes</h2>
+      <ul>
+        <li>Production-style environment for deployment, updates, and rollbacks.</li>
+        <li>Externally reachable website with controlled ingress and hardening.</li>
+        <li>Hands-on experience directly aligned with enterprise workflows.</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Adam James Posey · <a href="mailto:ad501452@ucf.edu">ad501452@ucf.edu</a></p>
+  </footer>
+</body>
+</html>
